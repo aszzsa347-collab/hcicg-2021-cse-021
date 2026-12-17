@@ -1,0 +1,9 @@
+# HCI & Computer Graphics - Lab Manual
+
+- **Submitted by:** Abdul Samad Zahid (2021-CSE-021)
+- **Submitted to:** Mam Iqra
+- **Department:** UVAS Business School, Department of Computer Science
+
+## Files
+- `main.cpp` — Task 1.2 OpenGL 800x600 window cleared with `glClearColor(0.08f, 0.22f, 0.26f, 1.0f)`, double buffering, and V-Sync.
+-
